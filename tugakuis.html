@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <style>
+        *{
+            font-family: "Poppins",sans-serif;
+        }
+        body{
+            min-height: 100vh;
+            /* background: linear-gradient(to right bottom,  #1A1A1A, #FC8867); */
+            background: rgb(23, 23, 23);
+            overflow: hidden;
+            background: radial-gradient(circle at bottom right,  #5F30F8 1%, #FC8867 8%, #1A1A1A 20%);
+            backdrop-filter: blur(50px);
+        }
+        p{
+            font-size: 14px;
+        }
+        .appbar{
+            /* background-color: aqua; */
+            padding: 0 300px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 50px;
+        }
+        .mainTitle h1{
+            font-weight: 700;
+            /* background: linear-gradient(to bottom, #5a316b, #5a316b); */
+            background: linear-gradient(90deg,  #5F30F8, #FC8867);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .titleDesc p{
+            width: 550px;
+            color: white;
+            font-weight: 200;
+        }
+
+        .buttons svg{
+            transform: scale(80%);
+        }
+        .buttons button{
+            background-color: #2D272A;
+            width: 40px;
+            height: 40px;
+            border: none;
+            border-radius: 5px;
+            margin: 0 2px;
+        }
+        .buttons button:hover{
+            background-color: rgba(43,39,41, 0.7);
+        }
+        .buttons button:active{
+            transform: scale(0.9);
+
+        }
+        .contain{
+            transform: translateX(250px);
+        }
+        .containers{
+            width: 5000px;
+            margin-top: 40px;
+            /* padding: 0 250px; */
+            display: flex;
+            /* overflow: hidden; */
+            /* background-color: #5F30F8; */
+            transform: translateX(0px);
+            transition:ease 0.8s;
+        }
+        .card{
+            width: 300px;
+            background-color: rgba(33,33,33, 0.6);
+            color: white;
+            text-align: center;
+            padding: 20px 15px;
+            border-radius: 10px;
+            margin: 0 10px;
+        }
+        .cardTitle p{
+            font-weight: 300;
+        }
+        .rate{
+            margin-bottom: 10px;
+        }
+        .icon{
+            margin: 10px 0;
+        }
+        .cardName{
+            margin: 10px 0 0 0;
+        }
+        .cardName h4{
+            font-weight: 600;
+            font-size: 20px;
+        }
+        .cardName p{
+            
+            font-weight: 200;
+        }
+    </style>
+</head>
+  <body>
+    <div class="appbar">
+        <div class="title">
+            <div class="mainTitle">
+                <h1>Testimonial</h1>
+            </div>
+            <div class="titleDesc">
+                <p>Don't just take our word for it - see what actual users of our service have to say about their experience.</p>
+            </div>
+        </div>
+        <div class="buttons">
+            <button id="left"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m313-440 224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z"/></svg></button>
+            <button id="right"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z"/></svg></button>
+        </div>
+    </div>
+    <div class="contain">
+        <div class="containers" id="container">
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="cardTitle">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum temporibus quidem ex omnis nobis. Inventore, distinctio provident, voluptatum quasi dignissimos aperiam autem repellat quos temporibus et atque vero fugit debitis quis quibusdam nam illum quidem, ab officiis molestias odio ducimus. Earum quod illum neque placeat officiis quo velit quas repudiandae.</p>
+                </div>
+                <div class="rate">
+                    <div class="star">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#f6f21d"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m354-287 126-76 126 77-33-144 111-96-146-13-58-136-58 135-146 13 111 97-33 143ZM233-120l65-281L80-590l288-25 112-265 112 265 288 25-218 189 65 281-247-149-247 149Zm247-350Z"/></svg>
+                    </div>
+                </div>
+                <div class="icon">
+                    <img width="60px" style="border-radius: 50%;" src="https://avatars.pfptown.com/008/thumb-512-minion-6038.webp" alt="">
+                </div>
+                <div class="cardName">
+                    <h4>Mbahoon</h4>
+                    <p>Photographer</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    <script>
+        const left=document.getElementById('left')
+        const right=document.getElementById('right')
+        let container=document.getElementById('container');
+        let num=1;
+        
+        left.onclick = function(){
+            if (num==7) {
+                //entah mau diisi apa
+            }
+            else{
+                console.log(num);
+                container.style.transform+= 'translateX(-320px)';
+                num++;
+            }
+        }
+        right.onclick = function(){
+            if (num==1) {
+                //ini juga
+            }
+            else{
+                container.style.transform+= 'translateX(320px)';
+                num-=1;
+            }
+            
+        }
+
+    
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
